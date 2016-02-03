@@ -2,8 +2,8 @@
 
 | Arrive | Flight Number | Name
 |--------|---------------|------
-| 03-10 ?? | ???           | hannes
+| 03-10 ??? | ??? | @hannesm
 
 | Depart | Flight Number | Name
 |--------|---------------|------
-| 03-17 ??   | ?????         | hannes
+| 03-17 ?? | ????? | @hannesm
