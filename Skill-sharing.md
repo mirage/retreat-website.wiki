@@ -1,6 +1,6 @@
 take:
-* code coverage with bisect-ppx (hannes)
-* automated documentation generation via GitHub hook (hannes)
+* code coverage with bisect-ppx (@hannesm)
+* automated documentation generation via GitHub hook (@hannesm)
 
 offer:
-* TLS 1.3 (hannes)
+* TLS 1.3 (@hannesm)
