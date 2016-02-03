@@ -10,7 +10,7 @@
 
 | Depart | Flight Number | Name
 |--------|---------------|------
+| 03-16 13:05 | LX2201 / LX3690 | jochen
 | 03-17 ?? | ????? | hannes
 | 03-17 17:30 | FR7753 | sonia
 | 03-17 17:30 | FR7753 | alfredo
-| 03-16 13:05 | LX2201 / LX3690 | jochen
