@@ -1,4 +1,5 @@
 If you want to work on a specific project/library and are looking for collaborators, please add
 
-* ocaml-aws (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-aws 
-* ocaml-wemachine (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-webmachine 
+* ocaml-aws (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-aws
+* ocaml-dispatch (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-dispatch
+* ocaml-wemachine (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-webmachine
