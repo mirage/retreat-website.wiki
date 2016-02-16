@@ -8,3 +8,4 @@ take:
 offer:
 * TLS 1.3 (hannes)
 * mirage-profile, ARM, mirage-net-xen, mini-os, irmin (talex5)
+* firewall security and NAT (yomimono)
