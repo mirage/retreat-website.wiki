@@ -2,6 +2,7 @@
 
 | Arrive | Flight Number | Name
 |--------|---------------|------
+| 03-05 21:15 | AT429 | marek
 | 03-09 19:20 | EZY8895 | hannes
 | 03-10 12:55 | IB3340 | sonia
 | 03-10 12:55 | IB3340 | alfredo
@@ -16,3 +17,4 @@
 | 03-17 12:00 | EZY8894 | hannes
 | 03-17 17:30 | FR7753 | sonia
 | 03-17 17:30 | FR7753 | alfredo
+| 03-26 12:30 | IB8375 | marek
