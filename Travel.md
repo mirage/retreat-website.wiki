@@ -8,6 +8,8 @@
 | 03-10 12:55 | IB3340 | alfredo
 | 03-11 10:50 | EZY6021 | joel
 | 03-11 13:50 | LH099 / LH1332 | jochen
+| 03-10 15:40 | AT661 | haesbaert
+
 
 
 | Depart | Flight Number | Name
@@ -17,4 +19,5 @@
 | 03-17 12:00 | EZY8894 | hannes
 | 03-17 17:30 | FR7753 | sonia
 | 03-17 17:30 | FR7753 | alfredo
+| 03-20 13:40 | IB3341 | haesbaert
 | 03-26 12:30 | IB8375 | marek
