@@ -3,6 +3,7 @@
 | Arrive | Flight Number | Name
 |--------|---------------|------
 | 03-05 21:15 | AT429 | marek
+| 03-09 12:55 | FR7728  | maker
 | 03-09 19:20 | EZY8895 | hannes
 | 03-10 07:00 | XG2999 | pat
 | 03-10 12:55 | IB3340 | sonia, alfredo
