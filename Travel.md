@@ -9,15 +9,15 @@
 | 03-10 12:55 | IB3340 | sonia, alfredo
 | 03-10 15:40 | AT661 | haesbaert
 | 03-11 10:50 | EZY6021 | joel
-| 03-11 13:50 | LH099 / LH1332 | jochen
 | 03-11 13:50 | LH1332 | jeremias
+| 03-13 13:50 | LH099 / LH1332 | jochen
 
 | Depart | Flight Number | Name
 |--------|---------------|------
 | 03-15 11:30 | EZY6022 | joel
 | 03-16 11:50 | IB3251  | maker
-| 03-16 13:05 | LX2201 / LX3690 | jochen
 | 03-17 12:00 | EZY8894 | hannes
+| 03-17 14:55 | LH1333 / LH122 | jochen
 | 03-17 17:30 | FR7753 | sonia, alfredo
 | 03-17 18:30 | XG2998 | pat
 | 03-18 15:55 | LH1333 | jeremias
