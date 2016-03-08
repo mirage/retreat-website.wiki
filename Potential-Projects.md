@@ -5,3 +5,6 @@ If you want to work on a specific project/library and are looking for collaborat
 * ocaml-wemachine (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-webmachine
 * fix mirage error reporting and handling
 * write unikernel deployment scripts using ocaml-aws (yomimono)
+* caching web proxy
+* NAT library improvements/1.0 release (yomimono)
+* Irmin-powered community blog
