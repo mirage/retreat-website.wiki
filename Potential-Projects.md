@@ -8,3 +8,4 @@ If you want to work on a specific project/library and are looking for collaborat
 * caching web proxy
 * NAT library improvements/1.0 release (yomimono)
 * Irmin-powered community blog
+* ocaml-github-powered mirageos library readme scraper
