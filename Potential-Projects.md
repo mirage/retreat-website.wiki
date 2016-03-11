@@ -10,4 +10,4 @@ If you want to work on a specific project/library and are looking for collaborat
 * NAT library improvements/1.0 release (yomimono)
 * Irmin-powered community blog
 * ocaml-github-powered mirageos library readme scraper
-* Git server-side implementation
+* Git server-side implementation URL: https://github.com/mirage/ocaml-git/issues/15
