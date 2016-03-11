@@ -3,6 +3,7 @@ If you want to work on a specific project/library and are looking for collaborat
 * ocaml-aws (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-aws
 * ocaml-dispatch (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-dispatch
 * ocaml-wemachine (proposed by seliopou) URL: https://github.com/inhabitedtype/ocaml-webmachine
+* Canopy, a unikernel static blog generator URL: https://github.com/Engil/canopy
 * fix mirage error reporting and handling
 * write unikernel deployment scripts using ocaml-aws (yomimono)
 * caching web proxy
