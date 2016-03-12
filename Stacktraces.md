@@ -9,3 +9,11 @@ Fatal error: exception Ipv4.Make(Ethif)(Arpv4).Routing.No_route_
 ```
 
 In the error message, it looks like the gw is set to `8.8.8.8`.
+
+- Syntax Error in your config.ml... leads to:
+```
+$ mirage configure --unix --net=socket
+mirage: unknown option `--unix'.
+Usage: mirage configure [OPTION]... 
+Try `mirage configure --help' or `mirage --help' for more information.
+```
