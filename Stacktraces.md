@@ -7,3 +7,5 @@ ARP: transmitting probe -> 10.0.0.1
 IP.output: arp timeout to gw 8.8.8.8
 Fatal error: exception Ipv4.Make(Ethif)(Arpv4).Routing.No_route_
 ```
+
+In the error message, it looks like the gw is set to `8.8.8.8`.
